@@ -11,9 +11,11 @@ while True:
 
     if message.lower() == "history":
         print("\nCarbon: Here is your conversation history \n")
-        for item in history:
-            print(item)
+
+        for index, item in enumerate(history, start=1):
+            print(f"{index}. {item}")
         print()
+
     else:
         history.append(message)
         print("Carbon:",message,"\n")
